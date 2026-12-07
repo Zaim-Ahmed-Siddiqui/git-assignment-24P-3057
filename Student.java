@@ -27,4 +27,13 @@ public class Student {
         }
         return total / marks.length;
     }
+
+    public String grade() {
+        double score = average();
+        if (score >= 88) return "A";
+        if (score >= 80) return "B";
+        if (score >= 70) return "C";
+        if (score >= 60) return "D";
+        return "F";
+    }
 }
